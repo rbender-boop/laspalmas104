@@ -448,3 +448,10 @@ input[type=range]{width:100%;accent-color:var(--gold);cursor:pointer;height:4px;
 .peer .val{font-family:var(--f-display);font-size:1.25rem;color:var(--navy);text-align:right;white-space:nowrap}
 .peer.lead .val{color:var(--gold-dk);font-weight:700}
 @media(max-width:640px){.peer{grid-template-columns:1fr auto}.peer .ptrack{display:none}}
+
+/* ---- survey page + 10-item nav (2026-12-03) ---- */
+.survey-frame img{background:#fff;border:1px solid var(--line)}
+.dl-row{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:26px}
+@media(min-width:901px) and (max-width:1280px){.nav-links{gap:15px}.nav-links a{font-size:.67rem;letter-spacing:.09em}.nav-cta{padding:8px 12px}}
+@media(min-width:901px) and (max-width:1040px){.nav-links{gap:10px}.nav-links a{font-size:.63rem;letter-spacing:.06em}}
+@media(max-width:1000px){.nav-links{display:none}.burger{display:flex}}
