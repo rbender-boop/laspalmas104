@@ -20,10 +20,10 @@
 <body>
 <nav class="nav" id="nav">
   <a class="nav-logo" href="index.html"><span class="t">Las Palmas 104</span><span class="s">Punta Espada · Cap Cana</span></a>
-  <ul class="nav-links"><li><a href="index.html">Home</a></li><li><a href="the-lot.html">The Lot</a></li><li><a href="villa-concepts.html">Concepts</a></li><li><a href="cap-cana.html">Cap Cana</a></li><li><a href="investment.html">Investment</a></li><li><a href="returns.html" class="active">Returns</a></li><li><a href="location.html">Location</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="survey.html">Survey</a></li><li><a class="nav-video" href="index.html#video">&#9654; Video</a></li><li><a class="nav-cta" href="contact.html">Inquire</a></li></ul>
+  <ul class="nav-links"><li><a href="index.html">Home</a></li><li><a href="the-lot.html">The Lot</a></li><li><a href="pricing.html">Price</a></li><li><a href="villa-concepts.html">Concepts</a></li><li><a href="cap-cana.html">Cap Cana</a></li><li><a href="investment.html">Investment</a></li><li><a href="returns.html" class="active">Returns</a></li><li><a href="location.html">Location</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="survey.html">Survey</a></li><li><a class="nav-video" href="index.html#video">&#9654; Video</a></li><li><a class="nav-cta" href="contact.html">Inquire</a></li></ul>
   <button class="burger" aria-label="Menu"><span></span><span></span><span></span></button>
 </nav>
-<div class="mobile" id="mobile"><button class="close" aria-label="Close">&times;</button><a href="index.html">Home</a><a href="the-lot.html">The Lot</a><a href="villa-concepts.html">Villa Concepts</a><a href="cap-cana.html">Cap Cana</a><a href="investment.html">Investment</a><a href="returns.html">Returns</a><a href="location.html">Location</a><a href="gallery.html">Gallery</a><a href="survey.html">Survey</a><a href="index.html#video">&#9654; Video</a><a href="contact.html">Contact</a></div>
+<div class="mobile" id="mobile"><button class="close" aria-label="Close">&times;</button><a href="index.html">Home</a><a href="the-lot.html">The Lot</a><a href="pricing.html">Price &amp; Terms</a><a href="villa-concepts.html">Villa Concepts</a><a href="cap-cana.html">Cap Cana</a><a href="investment.html">Investment</a><a href="returns.html">Returns</a><a href="location.html">Location</a><a href="gallery.html">Gallery</a><a href="survey.html">Survey</a><a href="index.html#video">&#9654; Video</a><a href="contact.html">Contact</a></div>
 
 <header class="phero short" style="background-image:url('images/gallery-11.jpg')">
   <div class="container"><p class="overline">Buy &middot; Build &middot; Sell</p><h1>Returns Calculator</h1><p class="lead">Adjust every assumption and watch the returns update live. The base case below reflects current figures for Las Palmas 104.</p></div>
@@ -37,8 +37,8 @@
         <h2>Model the deal</h2>
 
         <div class="fld">
-          <div class="fld-top"><label>Land purchase price</label><div class="num"><span>$</span><input type="number" id="b-land" value="1800000" step="50000"></div></div>
-          <input type="range" id="s-land" min="800000" max="3500000" step="50000" value="1800000">
+          <div class="fld-top"><label>Land purchase price</label><div class="num"><span>$</span><input type="number" id="b-land" value="1890000" step="50000"></div></div>
+          <input type="range" id="s-land" min="800000" max="3500000" step="50000" value="1890000">
         </div>
 
         <div class="fld">
@@ -57,8 +57,8 @@
         </div>
 
         <div class="fld">
-          <div class="fld-top"><label>Resale value</label><div class="num wide"><span>$</span><input type="number" id="b-resale" value="7500000" step="100000"></div></div>
-          <input type="range" id="s-resale" min="4000000" max="12000000" step="100000" value="7500000">
+          <div class="fld-top"><label>Resale price / m&sup2;</label><div class="num"><span>$</span><input type="number" id="b-resale" value="5000" step="100"></div></div>
+          <input type="range" id="s-resale" min="2500" max="8000" step="100" value="5000">
         </div>
 
         <div class="fld">
@@ -77,23 +77,24 @@
       <div class="calc-out">
         <div class="rhero">
           <span class="overline">Projected profit</span>
-          <div class="big" id="o-profit">$2,650,000</div>
-          <div class="rsub"><b id="o-roi">54.6%</b> total ROI &middot; <b id="o-ann">24.3%</b>/yr &middot; <b id="o-mult">1.55&times;</b> equity</div>
+          <div class="big" id="o-profit">$2,560,000</div>
+          <div class="rsub"><b id="o-roi">51.8%</b> total ROI &middot; <b id="o-ann">23.2%</b>/yr &middot; <b id="o-mult">1.52&times;</b> equity</div>
         </div>
+        <p class="fine excl"><strong>Not included in this profit figure:</strong> financing, carrying costs and taxes, unless you fold them into soft or selling costs.</p>
         <div class="bd">
-          <div class="bd-row"><span>Land purchase</span><span id="o-land">$1,800,000</span></div>
+          <div class="bd-row"><span>Land purchase</span><span id="o-land">$1,890,000</span></div>
           <div class="bd-row"><span>Construction (<span id="o-size">1,500</span> m&sup2; &times; <span id="o-cpm">$1,900</span>)</span><span id="o-constr">$2,850,000</span></div>
           <div class="bd-row"><span>Soft costs</span><span id="o-soft">$200,000</span></div>
-          <div class="bd-row total"><span>Total invested</span><span id="o-allin">$4,850,000</span></div>
-          <div class="bd-row"><span>Resale value</span><span id="o-resale">$7,500,000</span></div>
+          <div class="bd-row total"><span>Total invested</span><span id="o-allin">$4,940,000</span></div>
+          <div class="bd-row"><span>Resale value (<b id="o-size2">1,500</b> m&sup2; &times; <b id="o-rpm">$5,000</b>)</span><span id="o-resale">$7,500,000</span></div>
           <div class="bd-row" id="row-sell" style="display:none"><span>Selling costs (<span id="o-sellp">0</span>%)</span><span id="o-sell">$0</span></div>
-          <div class="bd-row profit"><span>Profit after <span id="o-hold">2</span> yrs</span><span id="o-profit2">$2,650,000</span></div>
+          <div class="bd-row profit"><span>Profit after <span id="o-hold">2</span> yrs</span><span id="o-profit2">$2,560,000</span></div>
         </div>
         <div class="bars">
           <div class="bar"><span class="bl">Invested</span><div class="track"><div class="fill inv" id="bar-inv"></div></div></div>
           <div class="bar"><span class="bl">Resale</span><div class="track"><div class="fill res" id="bar-res"></div><div class="fill prof" id="bar-prof"></div></div></div>
         </div>
-        <p class="fine">Annualised return compounds the equity multiple over the hold period. Figures exclude financing, carrying costs and taxes unless you fold them into soft or selling costs.</p>
+        <p class="fine">Annualised return compounds the equity multiple over the hold period.</p>
       </div>
     </div>
 
@@ -112,8 +113,8 @@
   <div class="container">
     <div class="foot-grid">
       <div class="brand"><span class="t">Las Palmas 104</span><br><span class="s">Punta Espada · Cap Cana · Dominican Republic</span>
-        <p>A rare 3,004 m² estate lot on Punta Espada with permanent, unobstructed 270° views — the adjacent parcel is Cap Cana-owned and cannot be built on.</p></div>
-      <div><h4>Explore</h4><a href="the-lot.html">The Lot</a><br><a href="villa-concepts.html">Villa Concepts</a><br><a href="cap-cana.html">Cap Cana &amp; Growth</a><br><a href="investment.html">Investment Case</a><br><a href="location.html">Location &amp; Map</a><br><a href="gallery.html">Gallery</a><br><a href="survey.html">Lot Survey</a></div>
+        <p>A rare 3,008.71 m² estate lot on Punta Espada with permanent, unobstructed 270° views — the adjacent parcel is Cap Cana-owned and cannot be built on.</p></div>
+      <div><h4>Explore</h4><a href="the-lot.html">The Lot</a><br><a href="pricing.html">Price &amp; Terms</a><br><a href="villa-concepts.html">Villa Concepts</a><br><a href="cap-cana.html">Cap Cana &amp; Growth</a><br><a href="investment.html">Investment Case</a><br><a href="location.html">Location &amp; Map</a><br><a href="gallery.html">Gallery</a><br><a href="survey.html">Lot Survey</a></div>
       <div><h4>Inquire</h4><a href="mailto:steve.ankrom@theagencyre.com?subject=Las%20Palmas%20104%20inquiry">steve.ankrom@theagencyre.com</a><br><a href="tel:+18092241017" target="_blank" rel="noopener">+1 (809) 224-1017</a><br><a href="contact.html">Contact &amp; details</a><br><a href="downloads/Las-Palmas-104-Sales-Presentation.pdf" download>&#8681; Sales presentation (PDF)</a><br><a href="downloads/Las-Palmas-104-Survey.pdf" download>&#8681; Lot survey (PDF)</a></div>
     </div>
     <div class="foot-bot"><span>&copy; 2026 Las Palmas 104 · laspalmas104.com</span><span>Private sale · Punta Espada, Cap Cana</span></div>
@@ -124,7 +125,7 @@
 <script>
 (function(){
   var keys=['land','size','cpm','soft','resale','hold','sell'];
-  var base={land:1800000,size:1500,cpm:1900,soft:200000,resale:7500000,hold:2,sell:0};
+  var base={land:1890000,size:1500,cpm:1900,soft:200000,resale:5000,hold:2,sell:0};
   function box(k){return document.getElementById('b-'+k);}
   function sld(k){return document.getElementById('s-'+k);}
   function val(k){var v=parseFloat(box(k).value);return isNaN(v)?0:v;}
@@ -132,7 +133,7 @@
   function pct(n){return (n*100).toFixed(1)+'%';}
   function set(id,t){var e=document.getElementById(id);if(e)e.textContent=t;}
   function calc(){
-    var land=val('land'),size=val('size'),cpm=val('cpm'),soft=val('soft'),resale=val('resale'),hold=val('hold'),sell=val('sell');
+    var land=val('land'),size=val('size'),cpm=val('cpm'),soft=val('soft'),rpm=val('resale'),resale=size*rpm,hold=val('hold'),sell=val('sell');
     var constr=size*cpm, allIn=land+constr+soft, sellc=resale*sell/100, net=resale-sellc, profit=net-allIn;
     var roi=allIn>0?profit/allIn:0, mult=allIn>0?net/allIn:0;
     var ann=(allIn>0&&hold>0&&net>0)?Math.pow(net/allIn,1/hold)-1:0;
@@ -140,7 +141,7 @@
     set('o-roi',pct(roi)); set('o-ann',pct(ann)); set('o-mult',mult.toFixed(2)+'\u00d7');
     set('o-land',money(land)); set('o-constr',money(constr)); set('o-soft',money(soft));
     set('o-allin',money(allIn)); set('o-resale',money(resale)); set('o-sell',money(sellc));
-    set('o-size',Math.round(size).toLocaleString('en-US')); set('o-cpm',money(cpm));
+    set('o-size',Math.round(size).toLocaleString('en-US')); set('o-cpm',money(cpm)); set('o-size2',Math.round(size).toLocaleString('en-US')); set('o-rpm',money(rpm));
     set('o-sellp',(sell%1===0?sell:sell.toFixed(1))); set('o-hold',hold);
     document.getElementById('o-profit').style.color = profit>=0 ? '' : '#c0392b';
     document.getElementById('row-sell').style.display = sell>0 ? '' : 'none';
