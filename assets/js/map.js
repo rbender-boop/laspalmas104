@@ -80,7 +80,7 @@
 
   var el = document.getElementById('ccmap');
   if(!el) return;
-  if(!window.maplibregl){ el.innerHTML = '<p style="padding:40px;text-align:center;color:#666">Map could not load. See the attractions list above.</p>'; return; }
+  if(!window.maplibregl){ el.innerHTML = '<p style="padding:40px;text-align:center;color:#666">Map could not load. See the distances list below.</p>'; return; }
 
   var HOME = {center:LOT,zoom:13.0};
   var map = new maplibregl.Map({container:'ccmap',style:'https://tiles.openfreemap.org/styles/positron',center:HOME.center,zoom:HOME.zoom,attributionControl:false});
