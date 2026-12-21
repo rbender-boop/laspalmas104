@@ -19,7 +19,7 @@
   // reveal on scroll
   var io = new IntersectionObserver(function(entries){
     entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
-  }, {threshold:.14});
+  }, {threshold:0, rootMargin:'0px 0px -40px 0px'});   // any part in view reveals; a ratio threshold never fires on sections taller than ~7 screens
   document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
 
   // lightbox for gallery
