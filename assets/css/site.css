@@ -458,3 +458,5 @@ input[type=range]{width:100%;accent-color:var(--gold);cursor:pointer;height:4px;
 
 /* ---- phones: wide tables scroll sideways, long contact button wraps (2026-12-21) ---- */
 @media(max-width:700px){table.tbl{display:block;overflow-x:auto;max-width:100%}.contact-btns .btn{white-space:normal;overflow-wrap:anywhere;max-width:100%}.split-txt{min-width:0}}
+.chip-n{opacity:.55;font-weight:500;margin-left:3px}
+.ccmap,#ccmap{min-height:520px}
