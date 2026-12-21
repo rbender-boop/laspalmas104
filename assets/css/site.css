@@ -495,3 +495,15 @@ input[type=range]{width:100%;accent-color:var(--gold);cursor:pointer;height:4px;
 @media(max-height:760px){.mobile{gap:13px}.mobile a{font-size:1.3rem}}
 @media(max-width:900px){.strip-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:520px){.strip-grid{grid-template-columns:1fr}}
+
+/* 2026-12-21 location card list */
+.poi-h{font-size:1.25rem;margin:34px 0 12px;text-align:left}
+.poi-h small{font-family:var(--f-sans);font-size:.7rem;letter-spacing:.12em;color:#8a6d1f;margin-left:8px}
+.poi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+.poi{background:#fff;padding:14px 18px;display:flex;flex-direction:column;gap:3px;text-align:left}
+.poi-n{font-family:var(--f-serif);font-size:1.02rem;color:var(--navy)}
+.poi-d{font-family:var(--f-sans);font-size:.7rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--gold-dk)}
+.poi-go{align-self:flex-start;margin-top:4px;padding:0;border:0;background:none;font-family:var(--f-sans);font-size:.72rem;color:#37414d;text-decoration:underline;cursor:pointer}
+.poi-go:hover{color:var(--navy)}
+@media(max-width:900px){.poi-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.poi-grid{grid-template-columns:1fr}}

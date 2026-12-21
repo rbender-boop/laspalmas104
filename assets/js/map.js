@@ -107,7 +107,7 @@
   // Lot hero marker
   var lotEl = document.createElement('div'); lotEl.className='mk-lot';
   new maplibregl.Marker({element:lotEl}).setLngLat(LOT).setPopup(
-    new maplibregl.Popup({offset:20}).setHTML('<div class="pb"><span class="pop-tag">The Opportunity</span><h4>Las Palmas 104</h4><p>3,004 m² prime lot on Punta Espada with permanent, unobstructed 270° views — the parcel toward the road is Cap Cana-owned and non-buildable.</p></div>')
+    new maplibregl.Popup({offset:20}).setHTML('<div class="pb"><span class="pop-tag">The Opportunity</span><h4>Las Palmas 104</h4><p>3,008.71 m² prime lot on Punta Espada with permanent, unobstructed 270° views — the parcel toward the road is Cap Cana-owned and non-buildable.</p></div>')
   ).addTo(map);
   lotEl.addEventListener('click', function(){ reveal(LOT); });
 
@@ -131,4 +131,30 @@
       else { map.fitBounds(b,{padding:{top:60,bottom:50,left:60,right:60},maxZoom:14.5,duration:900}); }
     });
   });
+  // Card list under the map (only on pages that have #poi-list). "View on map" opens the pin.
+  var list = document.getElementById('poi-list');
+  if(list){
+    var HEADS = {golf:'Golf',beach:'Beaches & Clubs',marina:'Marina',restaurant:'Restaurants',adventure:'Adventure & Family',hotel:'Hotels & Resorts',beyond:'Beyond Cap Cana'};
+    var esc = function(t){ return String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;'); };
+    var h = '';
+    Object.keys(HEADS).forEach(function(c){
+      var ps = POIS.filter(function(p){ return p.cat===c; });
+      if(!ps.length) return;
+      h += '<h3 class="poi-h">'+esc(HEADS[c])+' <small>'+ps.length+'</small></h3><div class="poi-grid">';
+      ps.forEach(function(p){
+        h += '<div class="poi"><span class="poi-n">'+esc(p.name)+'</span><span class="poi-d">'+esc(p.dist||'')+'</span><button type="button" class="poi-go" data-id="'+p.id+'">View on map</button></div>';
+      });
+      h += '</div>';
+    });
+    list.innerHTML = h;
+    list.addEventListener('click', function(e){
+      var b = e.target.closest ? e.target.closest('.poi-go') : null; if(!b) return;
+      var mk = markers[b.getAttribute('data-id')]; if(!mk) return;
+      Object.keys(markers).forEach(function(id){ if(markers[id].getPopup().isOpen()) markers[id].togglePopup(); });
+      mk.getElement().style.display = '';
+      document.getElementById('ccmap').scrollIntoView({behavior:'smooth',block:'center'});
+      map.easeTo({center:mk.getLngLat(),zoom:Math.max(map.getZoom(),13.5),duration:900});
+      if(!mk.getPopup().isOpen()) mk.togglePopup();
+    });
+  }
 })();
