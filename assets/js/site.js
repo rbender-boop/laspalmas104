@@ -27,5 +27,6 @@
       img.addEventListener('click', function(){ lbimg.src = img.getAttribute('src'); lb.classList.add('open'); });
     });
     lb.addEventListener('click', function(){ lb.classList.remove('open'); });
+    document.addEventListener('keydown', function(e){ if(e.key==='Escape'){ lb.classList.remove('open'); } });
   }
 })();
