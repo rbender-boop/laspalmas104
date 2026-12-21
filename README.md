@@ -5,6 +5,7 @@ Static marketing site for the sale of **Las Palmas 104**, a 3,004 m² estate lot
 ## Pages
 - `index.html` — Home
 - `the-lot.html` — Specifications, buildable envelope, 270° views, diagrams, terrace video
+- `villa-concepts.html` — Five computer-generated villa design studies (every image labelled as a concept rendering)
 - `cap-cana.html` — Tourism & development growth story, attractions, videos
 - `investment.html` — Market data + illustrative 10-year appreciation scenarios (with disclaimer)
 - `returns.html` — Buy / build / sell returns calculator
@@ -25,7 +26,7 @@ laspalmas104-site/
   downloads/               # sales presentation PDF, survey PDF
   favicon.svg  vercel.json  robots.txt  sitemap.xml
 ```
-No build step — pure static HTML/CSS/JS. `/assets/` is cached for a year, so bump the `?v=` string on `site.css` and `site.js` in all 9 pages whenever either file changes. The map uses MapLibre GL (CDN) + OpenFreeMap tiles (no API key). Attraction thumbnails load from espadavilla.com.
+No build step — pure static HTML/CSS/JS. `/assets/` is cached for a year, so bump the `?v=` string on `site.css` and `site.js` in all 10 pages whenever either file changes. The map uses MapLibre GL (CDN) + OpenFreeMap tiles (no API key). Attraction thumbnails load from espadavilla.com.
 
 ## Deploy (Vercel)
 1. Push this folder to a GitHub repo (see git command in chat).
